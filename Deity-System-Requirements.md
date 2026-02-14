@@ -1,5 +1,3 @@
-# Requirements:
-
 ## Kaioshin
 - 200k in Str, Dex, Con OR Wil, Dex, Con
 
