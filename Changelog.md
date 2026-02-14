@@ -443,3 +443,6 @@ __[ Changes & Fixes ]__
 
 # 2/13/2025 no ping bc minor but thought i'd note this
 - Gender no longer gets swapped when Pride effect runs out.
+
+# 02/14/2026
+- Added Battle of Gods to the Movies questline
