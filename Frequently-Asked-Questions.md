@@ -45,11 +45,11 @@ If it's from a ToP wish, it can be customized more precisely.
 Create a Faction, and do `/f claim auto` to enable/disable chunk claiming. Griefed builds are non-restorable, but a helpful staff member can always assist cleanup efforts.
 If your build IS griefed, and you have evidence of the suspect, please report it to staff.
 
-## Where is the modpack for X Launcher? Why is X Launcher modpack not updated?
+## Where is the modpack for 'X' Launcher? Why is 'X' Launcher modpack not updated?
 
 Due to the scope of the Daima update being more of a "revamp" update as well, the mods required may change at various points of development. To put less tedious work onto the singular Monari,  all modpacks for the main launchers (MultiMC, Curseforge, Modrinth, Technic) will be updated shortly before the Daima update's release.
 
-## How do I go to X Location? What are the warps?
+## How do I go to 'X' Location? What are the warps?
 
 To see all warps, do `/warps`.
 
