@@ -57,7 +57,7 @@ To see all warps, do `/warps`.
 
 The HTC Dummies are a Deprecated (Dead/Unsupported) method. These will receive no more tweaks or updates. No more tiers, no buffs or nerfs. We want to move to more interesting methods of progression.
 
-## My game is glitching out: My entire screen turns into 1 color and my hand, chests and other entities turn black! What do I do?
+## My entire screen turns into 1 color and my hand, chests and other entities turn black, what to do?
 These are the only possible fixes we are currently aware of:
 
 __Fix 1 - Easiest and Recommended (CoreTweaks mod):__
