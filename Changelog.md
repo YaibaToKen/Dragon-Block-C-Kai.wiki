@@ -354,9 +354,11 @@ __[ Changes & Fixes ]__
 - Adjusted Senzu Bean amount received from buying with zeni.
 - Adjusted Senzu Bean price and amount received from Shenron NPC at spawn.
 - Added a variant recipe. This gives Chronoa's pudding instead of normal pudding, which gives a "special" effect (planned only, currently does nothing)
+
 <img width="257" height="140" alt="image" src="https://github.com/user-attachments/assets/56449c18-1109-48c2-9510-05298093ed06" />
 <img width="218" height="136" alt="image" src="https://github.com/user-attachments/assets/4e025923-b429-45e8-80b5-59d44923275e" />
 <img width="307" height="103" alt="image" src="https://github.com/user-attachments/assets/fb290cfb-2edd-45e0-818b-522d02996f1d" />
+
 <img width="311" height="162" alt="image" src="https://github.com/user-attachments/assets/a4ead08e-7d5c-43dd-8915-c307d0646073" />
 <img width="318" height="148" alt="image" src="https://github.com/user-attachments/assets/70d47733-63ba-437a-ae60-3d6d35f95668" />
 
@@ -395,9 +397,11 @@ __[ Changes & Fixes ]__
 - Adjusted Janemba's respawn rate (100 - 250). This is to avoid people constantly farming him over and over again so quickly. In other words now he takes x2.5 times longer to respawn
 
 **Old Dimension Sword will be removed from his drop table after the Autumn Event and will become unobtainable. You will not be able to redeem the old version for the new one.**
+
 <img width="331" height="544" alt="image" src="https://github.com/user-attachments/assets/609c57fc-884c-4372-a9a3-9047dc48dca3" />
 <img width="648" height="278" alt="image" src="https://github.com/user-attachments/assets/66723e51-c2c8-49bb-bb09-71a57229e3c2" />
 <img width="699" height="322" alt="image" src="https://github.com/user-attachments/assets/6b9c5be3-72d4-4de5-b065-6d43f657b7e4" />
+
 <img width="448" height="112" alt="image" src="https://github.com/user-attachments/assets/565a3149-0bca-41fb-be4d-c986f4f22c85" />
 <img width="406" height="107" alt="image" src="https://github.com/user-attachments/assets/3bbf5f93-af06-461a-8686-9c68b6dd8432" />
 
@@ -451,9 +455,11 @@ __[ Changes & Fixes ]__
 - Added Valentines Day Event. Fight Ribrianne and her crew to obtain Valentines Roses and Shards of Emotion. Using these.. you can craft the Valentines Exclusive Piko-Piko Hammer! Act quick, as this limited-time item won't be around long.
 
 Misc. Changes coming soon, primrily to Primal forms.
+
 <img width="278" height="237" alt="image" src="https://github.com/user-attachments/assets/7858ffdd-39a4-4c8a-9e40-846b4c153636" />
 <img width="258" height="197" alt="image" src="https://github.com/user-attachments/assets/54fcdac2-970d-49fd-a845-41e995c60057" />
 <img width="260" height="149" alt="image" src="https://github.com/user-attachments/assets/82f1750a-81af-4fdd-b0e6-f2b65a5d804e" />
+
 <img width="243" height="145" alt="image" src="https://github.com/user-attachments/assets/e4e886be-ed1c-48ab-a140-605dc5eaed49" />
 <img width="184" height="150" alt="image" src="https://github.com/user-attachments/assets/b4e6d15d-19fd-4d72-995b-04b3a92472c7" />
 
