@@ -467,3 +467,19 @@ Misc. Changes coming soon, primrily to Primal forms.
 - Updated Mod Whitelist. (Requests can be forwarded to my DM's or <#1360913140417564802> )
 - Mobs no longer spawn  at Spawn.
 - God Ritual Variant no longer drains ki. (Further changes to both it, and its unlock requirements are coming in the next log)
+
+# 02/15/2026
+- Beerus buffed, now applies slowness with each hit (does not stack), and has a lot more health, is faster, and does more damage
+- Beerus now gives more tp (400,000,000 --> 600,000,00)
+
+**Added new Beerus drops**
+- Beerus Chest: Gives +100 SPI & +50% WILL (3% drop chance)
+- Beerus Pants: Gives +20% DEX & +10% Strength (5% drop chance)
+- Beerus Boots: Gives +25% Constitution (5% drop chance)
+- Pudding: A token that when redeemed will allow you to get the aura of a God of Destruction! (1.5% drop chance)
+- Destroyer Earring: A token that when redeemed will allow you to get the powers of a God of Destruction! (0.2% drop chance)
+- Removed Herobrine
+
+<img width="257" height="92" alt="image" src="https://github.com/user-attachments/assets/4dcd68b4-1975-4e76-8483-ae1772d0cbb6" />
+<img width="266" height="97" alt="image" src="https://github.com/user-attachments/assets/7423a20c-0148-43db-b087-f3669e9a5c41" />
+<img width="260" height="72" alt="image" src="https://github.com/user-attachments/assets/4f6f1a38-220b-4789-bc20-42120da1bf68" />
