@@ -446,3 +446,18 @@ __[ Changes & Fixes ]__
 
 # 02/14/2026
 - Added Battle of Gods to the Movies questline
+
+# 12/14/2026
+- Added Valentines Day Event. Fight Ribrianne and her crew to obtain Valentines Roses and Shards of Emotion. Using these.. you can craft the Valentines Exclusive Piko-Piko Hammer! Act quick, as this limited-time item won't be around long.
+
+Misc. Changes coming soon, primrily to Primal forms.
+<img width="278" height="237" alt="image" src="https://github.com/user-attachments/assets/7858ffdd-39a4-4c8a-9e40-846b4c153636" />
+<img width="258" height="197" alt="image" src="https://github.com/user-attachments/assets/54fcdac2-970d-49fd-a845-41e995c60057" />
+<img width="260" height="149" alt="image" src="https://github.com/user-attachments/assets/82f1750a-81af-4fdd-b0e6-f2b65a5d804e" />
+<img width="243" height="145" alt="image" src="https://github.com/user-attachments/assets/e4e886be-ed1c-48ab-a140-605dc5eaed49" />
+<img width="184" height="150" alt="image" src="https://github.com/user-attachments/assets/b4e6d15d-19fd-4d72-995b-04b3a92472c7" />
+
+# 12/14/2026 (part 3)
+- Updated Mod Whitelist. (Requests can be forwarded to my DM's or <#1360913140417564802> )
+- Mobs no longer spawn  at Spawn.
+- God Ritual Variant no longer drains ki. (Further changes to both it, and its unlock requirements are coming in the next log)
