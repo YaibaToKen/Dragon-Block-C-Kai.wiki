@@ -483,3 +483,6 @@ Misc. Changes coming soon, primrily to Primal forms.
 <img width="257" height="92" alt="image" src="https://github.com/user-attachments/assets/4dcd68b4-1975-4e76-8483-ae1772d0cbb6" />
 <img width="266" height="97" alt="image" src="https://github.com/user-attachments/assets/7423a20c-0148-43db-b087-f3669e9a5c41" />
 <img width="260" height="72" alt="image" src="https://github.com/user-attachments/assets/4f6f1a38-220b-4789-bc20-42120da1bf68" />
+
+# 02/15/2026
+- Fixed an issue relating to Effects.
